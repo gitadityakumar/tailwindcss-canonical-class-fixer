@@ -1,0 +1,37 @@
+{
+  "name": "@100xadi/tcf",
+  "version": "0.1.1",
+  "description": "CLI to check and rewrite Tailwind CSS v4 classes to their canonical form.",
+  "type": "module",
+  "bin": {
+    "tcf": "bin/tcf.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node bin/tcf.mjs --check",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "tailwindcss",
+    "tailwind",
+    "canonical",
+    "formatter",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "tailwindcss": "^4.3.1",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@10.33.2"
+}
